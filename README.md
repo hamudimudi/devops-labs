@@ -16,3 +16,4 @@ The first exercise is a simple **ping script** written in Python.
 1. Make sure you have Python installed:
    ```bash
    python3 --version
+python3 ping_test.py
